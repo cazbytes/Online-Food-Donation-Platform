@@ -1,4 +1,5 @@
 import { useState } from "react";
+import "../styles/DonationPage.css";
 
 function DonationPage(){
     const [foodTitle, setFoodTitle] = useState("");
@@ -54,12 +55,12 @@ function DonationPage(){
     const imageURL = image ? URL.createObjectURL(image) : null;
     
     return(
-        <div>
+        <div className = "donation-page">
             <h1>FoodShare</h1>
             <h2>Post a Donation</h2>
             <p>Share surplus food with those in need.</p>
 
-            <form onSubmit={handleSubmit}>
+            <form className="donation-form" onSubmit={handleSubmit}>
                 <label htmlFor="foodTitle">Food title*</label>
                 <input type="text" name="foodTitle" id="foodTitle" value={foodTitle} onChange={(event)=> setFoodTitle(event.target.value)} placeholder="e.g. Fresh Bread" required />
 
