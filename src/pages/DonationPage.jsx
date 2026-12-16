@@ -56,9 +56,14 @@ function DonationPage(){
     
     return(
         <div className = "donation-page">
-            <h1>FoodShare</h1>
+            <header className="donation-header"> 
+                <h1>FoodShare</h1>
+                <a href="/">Back to Dasboard</a>
+            </header>
+
             <h2>Post a Donation</h2>
             <p>Share surplus food with those in need.</p>
+            
 
             <form className="donation-form" onSubmit={handleSubmit}>
                 <label htmlFor="foodTitle">Food title*</label>

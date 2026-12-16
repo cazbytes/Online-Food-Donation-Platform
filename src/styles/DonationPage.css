@@ -3,7 +3,7 @@
     background-color: #f6f8f5;
     color: #1B2A22;
     font-family:'Inter', sans-serif;
-    padding: 32px 20px;
+    padding: 32px auto;
 }
 
 .donation-form{
@@ -44,4 +44,35 @@
     border-radius: 8px;
     font-weight: 600;
     cursor: pointer;
+}
+
+.donation-header{
+    background-color: #14532d;
+    color:#ffffff;
+    padding: 18px 4px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.donation-header h1{
+    color:#ffffff;
+    font-size: 24px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    margin: 0;
+}
+.donation-header a{
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.donation-header a{
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.donation-header a:hover{
+    text-decoration: underline;
 }
