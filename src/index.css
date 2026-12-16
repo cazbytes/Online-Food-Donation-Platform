@@ -3,12 +3,11 @@
     font-family: 'Inter', sans-serif;
     color: #1B2A22;
     background-color: #F6F8F5;
-
+    color-scheme: light;
     font-synthesis: none;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-
 }
 
 * {
@@ -21,4 +20,7 @@ body {
     min-height: 100vh;
 }
 
-
+#root {
+    width: 100%;
+    min-height: 100vh;
+}
