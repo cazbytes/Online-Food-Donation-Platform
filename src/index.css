@@ -9,7 +9,6 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 
-    color-scheme: light;
 }
 
 * {
@@ -22,7 +21,4 @@ body {
     min-height: 100vh;
 }
 
-#root {
-    width: 100%;
-    min-height: 100vh;
-}
+
